@@ -167,8 +167,8 @@ essayer l'assistant.
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/Christophe-Ringot/OC_P7_RAG.git
-cd OC_P7_RAG
+git clone https://github.com/Christophe-Ringot/OC_P7_Assistant_RAG_Evenements.git
+cd OC_P7_Assistant_RAG_Evenements
 ```
 
 ### 2. Configurer sa clé Mistral
